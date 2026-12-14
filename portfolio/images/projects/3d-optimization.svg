@@ -1,0 +1,40 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI / ML project placeholder">
+  <defs>
+    <linearGradient id="grad-3d-optimization" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141a2c"/>
+      <stop offset="100%" stop-color="#1b2340"/>
+    </linearGradient>
+    <pattern id="grid-3d-optimization" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#5B5FEF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#grad-3d-optimization)"/>
+  <rect width="800" height="500" fill="url(#grid-3d-optimization)"/>
+  <line x1="695.0" y1="163.5" x2="756.4" y2="105.0" stroke="#5B5FEF" stroke-opacity="0.58" stroke-width="1"/>
+<line x1="695.0" y1="163.5" x2="554.5" y2="212.4" stroke="#5B5FEF" stroke-opacity="0.26" stroke-width="1"/>
+<line x1="695.0" y1="163.5" x2="749.0" y2="50.7" stroke="#5B5FEF" stroke-opacity="0.37" stroke-width="1"/>
+<line x1="370.8" y1="97.3" x2="313.7" y2="208.0" stroke="#5B5FEF" stroke-opacity="0.38" stroke-width="1"/>
+<line x1="370.8" y1="97.3" x2="361.0" y2="80.5" stroke="#5B5FEF" stroke-opacity="0.90" stroke-width="1"/>
+<line x1="756.4" y1="105.0" x2="749.0" y2="50.7" stroke="#5B5FEF" stroke-opacity="0.73" stroke-width="1"/>
+<line x1="525.2" y1="291.2" x2="554.5" y2="212.4" stroke="#5B5FEF" stroke-opacity="0.58" stroke-width="1"/>
+<line x1="313.7" y1="208.0" x2="361.0" y2="80.5" stroke="#5B5FEF" stroke-opacity="0.32" stroke-width="1"/>
+<line x1="92.2" y1="174.3" x2="62.8" y2="185.3" stroke="#5B5FEF" stroke-opacity="0.84" stroke-width="1"/>
+<line x1="238.6" y1="367.9" x2="364.5" y2="363.0" stroke="#5B5FEF" stroke-opacity="0.37" stroke-width="1"/>
+<line x1="238.6" y1="367.9" x2="127.1" y2="377.4" stroke="#5B5FEF" stroke-opacity="0.44" stroke-width="1"/>
+  <circle cx="695.0" cy="163.5" r="2.8" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="370.8" cy="97.3" r="4.8" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="756.4" cy="105.0" r="3.1" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="525.2" cy="291.2" r="4.5" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="554.5" cy="212.4" r="4.5" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="313.7" cy="208.0" r="3.8" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="92.2" cy="174.3" r="4.4" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="238.6" cy="367.9" r="4.4" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="361.0" cy="80.5" r="4.5" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="62.8" cy="185.3" r="3.3" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="749.0" cy="50.7" r="4.9" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="364.5" cy="363.0" r="4.1" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="127.1" cy="377.4" r="3.4" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="676.4" cy="387.1" r="2.8" fill="#5B5FEF" fill-opacity="0.85"/>
+  <text x="32" y="452" font-family="'JetBrains Mono', monospace" font-size="14" letter-spacing="1" fill="#5B5FEF" fill-opacity="0.75">AI / ML</text>
+  <text x="32" y="472" font-family="'JetBrains Mono', monospace" font-size="11" fill="#5B5FEF" fill-opacity="0.4">/// replace with project screenshot</text>
+</svg>

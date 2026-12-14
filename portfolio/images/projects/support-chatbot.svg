@@ -1,0 +1,45 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI / ML project placeholder">
+  <defs>
+    <linearGradient id="grad-support-chatbot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141a2c"/>
+      <stop offset="100%" stop-color="#1b2340"/>
+    </linearGradient>
+    <pattern id="grid-support-chatbot" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#5B5FEF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#grad-support-chatbot)"/>
+  <rect width="800" height="500" fill="url(#grid-support-chatbot)"/>
+  <line x1="697.8" y1="97.7" x2="730.5" y2="199.8" stroke="#5B5FEF" stroke-opacity="0.46" stroke-width="1"/>
+<line x1="697.8" y1="97.7" x2="710.1" y2="154.7" stroke="#5B5FEF" stroke-opacity="0.71" stroke-width="1"/>
+<line x1="440.4" y1="242.9" x2="361.5" y2="282.5" stroke="#5B5FEF" stroke-opacity="0.56" stroke-width="1"/>
+<line x1="440.4" y1="242.9" x2="435.2" y2="291.0" stroke="#5B5FEF" stroke-opacity="0.76" stroke-width="1"/>
+<line x1="440.4" y1="242.9" x2="430.3" y2="256.6" stroke="#5B5FEF" stroke-opacity="0.91" stroke-width="1"/>
+<line x1="730.5" y1="199.8" x2="672.6" y2="344.0" stroke="#5B5FEF" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="730.5" y1="199.8" x2="710.1" y2="154.7" stroke="#5B5FEF" stroke-opacity="0.75" stroke-width="1"/>
+<line x1="361.5" y1="282.5" x2="315.1" y2="423.0" stroke="#5B5FEF" stroke-opacity="0.26" stroke-width="1"/>
+<line x1="361.5" y1="282.5" x2="435.2" y2="291.0" stroke="#5B5FEF" stroke-opacity="0.63" stroke-width="1"/>
+<line x1="361.5" y1="282.5" x2="430.3" y2="256.6" stroke="#5B5FEF" stroke-opacity="0.63" stroke-width="1"/>
+<line x1="361.5" y1="282.5" x2="355.2" y2="417.0" stroke="#5B5FEF" stroke-opacity="0.33" stroke-width="1"/>
+<line x1="315.1" y1="423.0" x2="355.2" y2="417.0" stroke="#5B5FEF" stroke-opacity="0.80" stroke-width="1"/>
+<line x1="80.3" y1="455.7" x2="142.5" y2="459.9" stroke="#5B5FEF" stroke-opacity="0.69" stroke-width="1"/>
+<line x1="435.2" y1="291.0" x2="430.3" y2="256.6" stroke="#5B5FEF" stroke-opacity="0.83" stroke-width="1"/>
+<line x1="435.2" y1="291.0" x2="355.2" y2="417.0" stroke="#5B5FEF" stroke-opacity="0.25" stroke-width="1"/>
+<line x1="228.0" y1="156.8" x2="310.7" y2="45.3" stroke="#5B5FEF" stroke-opacity="0.31" stroke-width="1"/>
+  <circle cx="697.8" cy="97.7" r="3.2" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="440.4" cy="242.9" r="3.1" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="730.5" cy="199.8" r="2.6" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="361.5" cy="282.5" r="4.7" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="315.1" cy="423.0" r="4.3" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="672.6" cy="344.0" r="2.8" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="80.3" cy="455.7" r="3.1" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="435.2" cy="291.0" r="5.0" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="430.3" cy="256.6" r="4.3" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="710.1" cy="154.7" r="3.6" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="142.5" cy="459.9" r="3.9" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="228.0" cy="156.8" r="5.0" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="355.2" cy="417.0" r="3.1" fill="#5B5FEF" fill-opacity="0.85"/>
+<circle cx="310.7" cy="45.3" r="4.1" fill="#5B5FEF" fill-opacity="0.85"/>
+  <text x="32" y="452" font-family="'JetBrains Mono', monospace" font-size="14" letter-spacing="1" fill="#5B5FEF" fill-opacity="0.75">AI / ML</text>
+  <text x="32" y="472" font-family="'JetBrains Mono', monospace" font-size="11" fill="#5B5FEF" fill-opacity="0.4">/// replace with project screenshot</text>
+</svg>

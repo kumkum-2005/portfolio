@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kumkum Kumari — AI/ML Enthusiast &amp; Python Developer</title>
+<meta name="description" content="Portfolio of Kumkum Kumari, a Computer Science Engineering student specializing in AI/ML, Computer Vision and Python development." />
+
+<!-- Fonts: Sora for display type, Inter for body copy, JetBrains Mono for code-flavored tags -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div id="loader" class="loader" aria-hidden="true">
+  <div class="loader__mark">
+    <span class="loader__bracket">&lt;</span>
+    <span class="loader__initials">KK</span>
+    <span class="loader__bracket">/&gt;</span>
+  </div>
+  <div class="loader__bar"><span></span></div>
+</div>
+
+<!-- ============ SCROLL PROGRESS BAR ============ -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="siteNav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__logo" aria-label="Kumkum Kumari — home">
+      <span class="nav__logo-bracket">&lt;</span>KK<span class="nav__logo-bracket">/&gt;</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#home" class="nav__link">Home</a>
+      <a href="#about" class="nav__link">About</a>
+      <a href="#experience" class="nav__link">Experience</a>
+      <a href="#skills" class="nav__link">Skills</a>
+      <a href="#projects" class="nav__link">Projects</a>
+      <a href="#education" class="nav__link">Education</a>
+      <a href="#certifications" class="nav__link">Certifications</a>
+      <a href="#contact" class="nav__link">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a href="https://github.com/kumkum-2005" target="_blank" rel="noopener" class="nav__icon-btn" aria-label="GitHub profile">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.66.5 12.03c0 5.1 3.29 9.42 7.86 10.95.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.6.24 2.77.12 3.06.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.17 0 1.57-.02 2.83-.02 3.22 0 .3.21.66.79.55A10.53 10.53 0 0 0 23.5 12.03C23.5 5.66 18.35.5 12 .5Z"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/kumkum-kumari-4a37ab293" target="_blank" rel="noopener" class="nav__icon-btn" aria-label="LinkedIn profile">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+      </a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode" title="Toggle theme">
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.4 4.4l1.7 1.7M17.9 17.9l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.4 19.6l1.7-1.7M17.9 6.1l1.7-1.7"/></svg>
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.6 15.4a8.6 8.6 0 0 1-10-11 8.7 8.7 0 1 0 10 11Z"/></svg>
+      </button>
+      <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <canvas id="networkCanvas" class="hero__canvas" aria-hidden="true"></canvas>
+    <div class="hero__grid-overlay" aria-hidden="true"></div>
+
+    <div class="hero__inner container">
+      <div class="hero__copy">
+        <p class="hero__tag">Currently exploring AI · ML · Computer Vision</p>
+        <h1 class="hero__title">
+          Hi, I'm<br><span class="hero__title-name">Kumkum Kumari</span>
+        </h1>
+        <p class="hero__role">AI/ML Enthusiast &amp; Python Developer</p>
+        <p class="hero__intro">
+          I'm a Computer Science Engineering student specializing in Artificial Intelligence
+          and Machine Learning. I enjoy building intelligent applications using machine learning,
+          computer vision, Python, and modern web technologies.
+        </p>
+
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">View My Projects</a>
+          <a href="assets/Kumkum_Kumari_Resume.pdf" download class="btn btn--ghost">Download Resume</a>
+          <a href="#contact" class="btn btn--text">Contact Me</a>
+        </div>
+
+        <div class="hero__socials">
+          <a href="https://github.com/kumkum-2005" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.66.5 12.03c0 5.1 3.29 9.42 7.86 10.95.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.6.24 2.77.12 3.06.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.17 0 1.57-.02 2.83-.02 3.22 0 .3.21.66.79.55A10.53 10.53 0 0 0 23.5 12.03C23.5 5.66 18.35.5 12 .5Z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.linkedin.com/in/kumkum-kumari-4a37ab293" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__portrait">
+        <div class="hero__portrait-frame">
+          <img src="images/profile/kumkum-profile.jpg" alt="Portrait of Kumkum Kumari" width="440" height="520" />
+        </div>
+        <span class="hero__chip hero__chip--1">Python</span>
+        <span class="hero__chip hero__chip--2">TensorFlow</span>
+        <span class="hero__chip hero__chip--3">OpenCV</span>
+        <span class="hero__chip hero__chip--4">Scikit-learn</span>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll-cue" aria-label="Scroll to About section">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="about section">
+    <div class="container about__grid">
+      <div class="about__heading">
+        <div class="about__photo">
+          <img src="images/profile/kumkum-profile.jpg" alt="Kumkum Kumari" width="220" height="260" />
+        </div>
+        <h2 class="section-title">About Me</h2>
+        <p class="section-lede">A quick introduction to who I am and what I'm building toward.</p>
+      </div>
+
+      <div class="about__body">
+        <p>
+          I'm a B.Tech Computer Science Engineering student at ARKA JAIN University, specializing in
+          Artificial Intelligence and Machine Learning, expected to graduate in 2027. My work sits at the
+          intersection of <strong>Artificial Intelligence</strong>, <strong>Machine Learning</strong>,
+          <strong>Computer Vision</strong> and <strong>Deep Learning</strong> — with Python as my primary
+          tool and web development as the layer that makes these systems usable.
+        </p>
+        <p>
+          I like solving real-world problems with technology: screening resumes automatically, optimizing
+          3D meshes for printing, tracking objects in a live video feed, or simply building a clean web
+          interface around a model. I'm just as comfortable learning a new library over a weekend as I am
+          shipping a finished project end to end.
+        </p>
+        <p>
+          Outside of coursework, I actively build practical projects, take part in hackathons, and keep
+          expanding my toolkit — currently deepening my knowledge of computer vision pipelines and
+          production-ready web development.
+        </p>
+
+        <div class="about__facts">
+          <div class="about__fact">
+            <span class="about__fact-label">Based in</span>
+            <span class="about__fact-value">Jamshedpur, Jharkhand, India</span>
+          </div>
+          <div class="about__fact">
+            <span class="about__fact-label">Studying</span>
+            <span class="about__fact-value">B.Tech CSE (AI/ML), ARKA JAIN University</span>
+          </div>
+          <div class="about__fact">
+            <span class="about__fact-label">Graduating</span>
+            <span class="about__fact-value">2027</span>
+          </div>
+          <div class="about__fact">
+            <span class="about__fact-label">Focus areas</span>
+            <span class="about__fact-value">AI/ML, Computer Vision, Python, Web Dev</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience" class="experience section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Experience</h2>
+        <p class="section-lede">Internships where I've applied what I'm learning to real projects.</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <span class="timeline__period">2 months</span>
+            <h3>Intern — 3D Model Optimization System</h3>
+            <p class="timeline__org">NIT Jamshedpur</p>
+            <p>Worked on optimizing 3D STL models for 3D printing and scanning applications —
+              cleaning meshes, removing noise, and simplifying geometry using Open3D and Python.</p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <span class="timeline__period">3 months</span>
+            <h3>Intern</h3>
+            <p class="timeline__org">Skillhigh</p>
+            <p><!-- TODO: add a sentence or two on what you worked on during this internship --></p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <span class="timeline__period">1 month</span>
+            <h3>Intern</h3>
+            <p class="timeline__org">microIT</p>
+            <p><!-- TODO: add a sentence or two on what you worked on during this internship --></p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-lede">Languages, frameworks and tools I use to design, train and ship projects.</p>
+      </div>
+
+      <div class="skills__grid">
+
+        <article class="skill-card">
+          <div class="skill-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 17.5 10 21l6-3.5M4 12l6 3.5 6-3.5M4 6.5 10 10l6-3.5L10 3 4 6.5Z"/></svg>
+          </div>
+          <h3>Programming Languages</h3>
+          <ul class="skill-card__tags">
+            <li>Python</li><li>C</li><li>C++</li><li>Java</li><li>JavaScript</li><li>HTML</li><li>CSS</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="2.6"/><path d="M12 2.5c1.2 1.6 1.9 3.6 1.9 6s-.7 4.4-1.9 6c-1.2-1.6-1.9-3.6-1.9-6s.7-4.4 1.9-6ZM4.2 7c1.9-.6 4-.7 6.3-.1 2.3.6 4.2 1.8 5.6 3.3-1.9.6-4 .7-6.3.1-2.3-.6-4.2-1.8-5.6-3.3ZM4.2 17c1.4-1.5 3.3-2.7 5.6-3.3 2.3-.6 4.4-.5 6.3.1-1.4 1.5-3.3 2.7-5.6 3.3-2.3.6-4.4.5-6.3-.1Z"/></svg>
+          </div>
+          <h3>AI &amp; Machine Learning</h3>
+          <ul class="skill-card__tags">
+            <li>Machine Learning</li><li>Deep Learning</li><li>Computer Vision</li><li>NLP</li><li>Data Analysis</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="4" width="17" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>
+          </div>
+          <h3>Libraries &amp; Frameworks</h3>
+          <ul class="skill-card__tags">
+            <li>Scikit-learn</li><li>TensorFlow</li><li>PyTorch</li><li>OpenCV</li><li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>Open3D</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5.5h16M4 12h16M4 18.5h10"/><circle cx="19" cy="18.5" r="1.4" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <h3>Web Development</h3>
+          <ul class="skill-card__tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Flask</li><li>React</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v6c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3V6M4.5 12v6c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3v-6"/></svg>
+          </div>
+          <h3>Database</h3>
+          <ul class="skill-card__tags">
+            <li>MySQL</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 4 4 12l4 8M16 4l4 8-4 8M13.5 3.5l-3 17"/></svg>
+          </div>
+          <h3>Developer Tools</h3>
+          <ul class="skill-card__tags">
+            <li>Git</li><li>GitHub</li><li>VS Code</li><li>Jupyter Notebook</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="projects section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-lede">A selection of what I've built across AI/ML, computer vision and web development.</p>
+      </div>
+
+      <div class="projects__filters" role="tablist" aria-label="Filter projects by category">
+        <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
+        <button class="filter-btn" data-filter="aiml" role="tab" aria-selected="false">AI/ML</button>
+        <button class="filter-btn" data-filter="cv" role="tab" aria-selected="false">Computer Vision</button>
+        <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web Development</button>
+        <button class="filter-btn" data-filter="python" role="tab" aria-selected="false">Python</button>
+      </div>
+
+      <div class="projects__grid" id="projectsGrid">
+        <!-- Project cards are injected by js/script.js from the PROJECTS data array -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Project detail modal -->
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" data-close-modal aria-label="Close project details">&times;</button>
+      <div class="modal__media">
+        <img id="modalImage" src="" alt="" />
+      </div>
+      <div class="modal__body">
+        <p class="modal__category" id="modalCategory"></p>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+        <h4>Key features</h4>
+        <ul id="modalFeatures"></ul>
+        <h4>Technologies</h4>
+        <div class="modal__tech" id="modalTech"></div>
+        <div class="modal__links" id="modalLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats">
+    <div class="container stats__grid">
+      <div class="stat">
+        <span class="stat__number" data-count="10">0</span><span class="stat__plus">+</span>
+        <span class="stat__label">Projects completed</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number" data-count="5">0</span><span class="stat__plus">+</span>
+        <span class="stat__label">AI/ML projects</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number" data-count="4">0</span><span class="stat__plus">+</span>
+        <span class="stat__label">Computer vision projects</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number stat__number--text">Multiple</span>
+        <span class="stat__label">Technologies explored</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section id="education" class="education section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Education</h2>
+        <p class="section-lede">My academic path so far.</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <span class="timeline__period">2023 — 2027 (expected)</span>
+            <h3>Bachelor of Technology, Computer Science Engineering</h3>
+            <p class="timeline__org">ARKA JAIN University</p>
+            <p>Specialization in Artificial Intelligence and Machine Learning, with coursework and
+              independent projects spanning machine learning, computer vision, and full-stack web
+              development.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATIONS ============ -->
+  <section id="certifications" class="certifications section">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Certifications &amp; Achievements</h2>
+        <p class="section-lede">Courses, workshops and competitions along the way.</p>
+      </div>
+
+      <div class="cert-grid">
+        <article class="cert-card">
+          <div class="cert-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 3.5 7.5 12 12l8.5-4.5L12 3ZM3.5 12l8.5 4.5 8.5-4.5M3.5 16.5 12 21l8.5-4.5"/></svg>
+          </div>
+          <h3>Gemini</h3>
+          <p>Certification covering Google's Gemini AI model and its core capabilities.</p>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 13c1 1.5 2.2 2 3.5 2s2.5-.5 3.5-2M9.5 10h.01M14.5 10h.01"/></svg>
+          </div>
+          <h3>Gemini Nano Banana</h3>
+          <p>Hands-on badge exploring Gemini's image-generation and multimodal capabilities.</p>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+          </div>
+          <h3>Generative AI</h3>
+          <p>Certification covering generative AI fundamentals, model types and use cases.</p>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 3.5 7.5 12 12l8.5-4.5L12 3ZM3.5 12l8.5 4.5 8.5-4.5M3.5 16.5 12 21l8.5-4.5"/></svg>
+          </div>
+          <h3>Gen AI</h3>
+          <p>Additional coursework and certification in applied generative AI.</p>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h12v6a6 6 0 0 1-12 0V3Z"/><path d="M6 5H3.5A2.5 2.5 0 0 0 4 10M18 5h2.5A2.5 2.5 0 0 1 20 10M12 15v3M9 21h6"/></svg>
+          </div>
+          <h3>PW Gen AI</h3>
+          <p>Generative AI course completed with Physics Wallah.</p>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="18" height="12" rx="1.5"/><path d="M7 10h4M7 14h7"/><circle cx="17" cy="14" r="1.4" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <h3>Cisco Packet Tracer</h3>
+          <p>Certification in network simulation and configuration using Cisco Packet Tracer.</p>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="2.6"/><path d="M12 2.5c1.2 1.6 1.9 3.6 1.9 6s-.7 4.4-1.9 6c-1.2-1.6-1.9-3.6-1.9-6s.7-4.4 1.9-6ZM4.2 7c1.9-.6 4-.7 6.3-.1 2.3.6 4.2 1.8 5.6 3.3-1.9.6-4 .7-6.3.1-2.3-.6-4.2-1.8-5.6-3.3Z"/></svg>
+          </div>
+          <h3>Machine Learning</h3>
+          <p>Certification covering core machine learning concepts and applied techniques.</p>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 11.5 11 13.5 15.5 9"/><circle cx="12" cy="12" r="8.5"/></svg>
+          </div>
+          <h3>Mock Test</h3>
+          <p>Certificate of completion for a technical mock assessment.</p>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h12v6a6 6 0 0 1-12 0V3Z"/><path d="M6 5H3.5A2.5 2.5 0 0 0 4 10M18 5h2.5A2.5 2.5 0 0 1 20 10M12 15v3M9 21h6"/></svg>
+          </div>
+          <h3>Hack Horizon 2.0</h3>
+          <p>Secured 25th position among 100+ teams for building "City Serve," a hyperlocal service platform.</p>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 3.5 6v6c0 5 3.6 8.7 8.5 10 4.9-1.3 8.5-5 8.5-10V6L12 2Z"/><path d="m8.5 12 2.4 2.4L15.5 9.6"/></svg>
+          </div>
+          <h3>Hackathon Participant</h3>
+          <p>Participated in three hackathons in total, building functional prototypes under time constraints.</p>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 4h6l1 3h3v2h-1.2l-1.6 10a2 2 0 0 1-2 1.7H8.8a2 2 0 0 1-2-1.7L5.2 9H4V7h3l1-3Z"/><path d="M10 11v5M14 11v5"/></svg>
+          </div>
+          <h3>Git Version Control</h3>
+          <p>Completed a Git course through GeeksforGeeks, covering branching, collaboration and workflows.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GITHUB ============ -->
+  <section id="github" class="github section section--alt">
+    <div class="container github__inner">
+      <div class="github__copy">
+        <h2 class="section-title">Explore My Code</h2>
+        <p>
+          Most of what I build lives on GitHub — from machine learning experiments to full web
+          applications. Take a look at the repositories, read through the commit history, and feel
+          free to open an issue or fork anything that's useful to you.
+        </p>
+        <a href="https://github.com/kumkum-2005?tab=repositories" target="_blank" rel="noopener" class="btn btn--primary">
+          Visit My GitHub Profile
+        </a>
+      </div>
+
+      <!-- These link to your repositories tab rather than individual repos, since exact
+           repo names/URLs weren't provided. Once you have them, point each card's href
+           at the specific repository for a more direct link. -->
+      <div class="github__repos">
+        <a class="repo-card" href="https://github.com/kumkum-2005?tab=repositories" target="_blank" rel="noopener">
+          <span class="repo-card__icon">◆</span>
+          <span class="repo-card__name">AI Resume Screening</span>
+          <span class="repo-card__desc">NLP-based resume &amp; JD matching</span>
+        </a>
+        <a class="repo-card" href="https://github.com/kumkum-2005?tab=repositories" target="_blank" rel="noopener">
+          <span class="repo-card__icon">◆</span>
+          <span class="repo-card__name">Real-Time Object Tracking</span>
+          <span class="repo-card__desc">YOLO + OpenCV live tracking</span>
+        </a>
+        <a class="repo-card" href="https://github.com/kumkum-2005?tab=repositories" target="_blank" rel="noopener">
+          <span class="repo-card__icon">◆</span>
+          <span class="repo-card__name">3D Model Optimization</span>
+          <span class="repo-card__desc">Open3D mesh cleanup pipeline</span>
+        </a>
+        <a class="repo-card" href="https://github.com/kumkum-2005?tab=repositories" target="_blank" rel="noopener">
+          <span class="repo-card__icon">◆</span>
+          <span class="repo-card__name">City Service Platform</span>
+          <span class="repo-card__desc">Hyperlocal services platform</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Let's Build Something Amazing Together!</h2>
+        <p class="section-lede">Have an internship opening, a project idea, or just want to say hi? My inbox is open.</p>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__info">
+          <a class="contact__row" href="mailto:kumkummahto7@gmail.com">
+            <span class="contact__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+            </span>
+            <span>
+              <span class="contact__row-label">Email</span>
+              <span class="contact__row-value">kumkummahto7@gmail.com</span>
+            </span>
+          </a>
+
+          <a class="contact__row" href="tel:+919263185108">
+            <span class="contact__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6.5 3h3l1.3 4.3-2 1.7a13 13 0 0 0 6.2 6.2l1.7-2 4.3 1.3v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3Z"/></svg>
+            </span>
+            <span>
+              <span class="contact__row-label">Phone</span>
+              <span class="contact__row-value">+91 92631 85108</span>
+            </span>
+          </a>
+
+          <a class="contact__row" href="https://github.com/kumkum-2005" target="_blank" rel="noopener">
+            <span class="contact__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12 .5C5.65.5.5 5.66.5 12.03c0 5.1 3.29 9.42 7.86 10.95.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.6.24 2.77.12 3.06.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.17 0 1.57-.02 2.83-.02 3.22 0 .3.21.66.79.55A10.53 10.53 0 0 0 23.5 12.03C23.5 5.66 18.35.5 12 .5Z"/></svg>
+            </span>
+            <span>
+              <span class="contact__row-label">GitHub</span>
+              <span class="contact__row-value">github.com/kumkum-2005</span>
+            </span>
+          </a>
+
+          <a class="contact__row" href="https://www.linkedin.com/in/kumkum-kumari-4a37ab293" target="_blank" rel="noopener">
+            <span class="contact__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+            </span>
+            <span>
+              <span class="contact__row-label">LinkedIn</span>
+              <span class="contact__row-value">linkedin.com/in/kumkum-kumari-4a37ab293</span>
+            </span>
+          </a>
+
+          <a class="contact__row" href="https://www.google.com/maps/place/Jamshedpur,+Jharkhand" target="_blank" rel="noopener">
+            <span class="contact__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+            </span>
+            <span>
+              <span class="contact__row-label">Location</span>
+              <span class="contact__row-value">Jamshedpur, Jharkhand, India</span>
+            </span>
+          </a>
+        </div>
+
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="fullName">Full name</label>
+            <input type="text" id="fullName" name="fullName" required autocomplete="name" />
+          </div>
+          <div class="form-row">
+            <label for="emailAddress">Email address</label>
+            <input type="email" id="emailAddress" name="emailAddress" required autocomplete="email" />
+          </div>
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <p>&copy; <span id="year"></span> Kumkum Kumari. Built with HTML, CSS &amp; JavaScript.</p>
+    <div class="footer__socials">
+      <a href="https://github.com/kumkum-2005" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+      <a href="https://www.linkedin.com/in/kumkum-kumari-4a37ab293" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+      <a href="mailto:kumkummahto7@gmail.com" aria-label="Email">Email</a>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
